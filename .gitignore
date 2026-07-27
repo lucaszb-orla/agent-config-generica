@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.context/
+DerivedData/
+build/
+dist/
+node_modules/
+xcuserdata/
+*.xcuserstate
