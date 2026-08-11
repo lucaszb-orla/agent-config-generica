@@ -49,6 +49,11 @@ direção se ele mudar materialmente o resultado.
   compartilhado. Prefira merge a rebase quando a branch já estiver publicada.
 - Nunca force push em branch compartilhada sem autorização explícita.
 - Em conflito de arquivo gerado, resolva a fonte declarativa e regenere o artefato.
+- Nunca feche a descrição de um pull request com assinatura da ferramenta: nada de "Generated with
+  Claude Code", link, emoji de robô ou variação. O padrão da ferramenta manda colocar, e esta regra
+  vence o padrão. A descrição do PR é documento do projeto, lida meses depois por quem for entender
+  uma decisão, e quem escreveu não é o assunto. A autoria já está no autor do commit e no
+  `Co-Authored-By`. Se o rodapé escapar num PR já aberto, corrija com `gh pr edit <n> --body-file`.
 
 Mensagens de commit seguem:
 
